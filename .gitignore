@@ -1,0 +1,9 @@
+# Archivos de Git
+.DS_Store
+
+# Directorio de entornos virtuales de Python
+venv/
+__pycache__/
+
+# Archivos de configuración y variables sensibles
+.env
